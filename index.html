@@ -532,47 +532,47 @@ body.intro #hvC .cur,body.intro #hvC .sep.s2{display:none}
 #secA .brc-pair{justify-content:flex-start}#secF .brc-pair,#info .iend .brc-pair{justify-content:center}
 .brc:focus-visible::after{content:"";position:absolute;inset:-7px;border-radius:999px;border:2px dashed #d8b46c;pointer-events:none}
 </style><style id="infocss">
-#info .hs{padding:0!important;position:relative;height:calc(var(--ivh,1vh) * 300)}
-#info .hs-stage{position:absolute;left:0;right:0;top:0;height:calc(var(--ivh,1vh) * 100);will-change:transform;display:flex;flex-direction:column;padding:9.5vh 2.6vw 3.2vh}
-#info .hs-hd{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding:0 1.6vw}
-#info .hs h2{font-size:clamp(34px,3.1vw,50px)!important}
-#info .hs-hd p{margin-top:.9vh;color:var(--ink2);font-size:clamp(15px,1.05vw,17px)}
-#info .hs-hint{font-size:14px;color:var(--ink2);display:flex;gap:10px;align-items:center;transition:opacity .5s}#info .hs-hint i{font-style:normal;font-size:18px;animation:hsn 1.8s ease-in-out infinite}
+#secP .hs{padding:0!important;position:relative;height:calc(var(--ivh,1vh) * 300)}
+#secP .hs-stage{position:absolute;left:0;right:0;top:0;height:calc(var(--ivh,1vh) * 100);will-change:transform;display:flex;flex-direction:column;padding:9.5vh 2.6vw 3.2vh}
+#secP .hs-hd{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding:0 1.6vw}
+#secP .hs h2{font-size:clamp(34px,3.1vw,50px)!important}
+#secP .hs-hd p{margin-top:.9vh;color:var(--ink2);font-size:clamp(15px,1.05vw,17px)}
+#secP .hs-hint{font-size:14px;color:var(--ink2);display:flex;gap:10px;align-items:center;transition:opacity .5s}#secP .hs-hint i{font-style:normal;font-size:18px;animation:hsn 1.8s ease-in-out infinite}
 @keyframes hsn{50%{transform:translateX(5px)}}
-#info .hs-scroll{position:relative;flex:1;min-height:0;margin:2.2vh 0 2.4vh}
-#info .hs-paper{position:absolute;left:28px;right:28px;top:14px;bottom:14px;overflow:hidden;background:#f6f1e6;box-shadow:inset 0 0 50px rgba(120,90,50,.16),0 24px 50px -30px rgba(60,35,15,.45)}
-#info .hs-paper::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(90deg,rgba(120,90,50,.03) 0 1px,transparent 1px 9px),linear-gradient(rgba(255,255,255,.18),transparent 12%,transparent 88%,rgba(90,60,30,.08))}
-#info .hs-pan{position:absolute;left:0;top:0;height:100%;will-change:transform}
-#info .hs-img{display:block;height:100%;width:100%;object-fit:cover;user-select:none;-webkit-user-drag:none}
-#info .hs-rod{position:absolute;top:0;bottom:0;width:30px;border-radius:7px;background:linear-gradient(90deg,#2a0d08,#6b2016 35%,#3a120c 70%,#1a0705);box-shadow:0 12px 22px -10px rgba(0,0,0,.55);z-index:2}
-#info .hs-rod::before,#info .hs-rod::after{content:"";position:absolute;left:-5px;right:-5px;height:20px;border-radius:5px;background:linear-gradient(90deg,#7a5a24,#e7c57e 45%,#8a6428)}
-#info .hs-rod::before{top:-12px}#info .hs-rod::after{bottom:-12px}
-#info .hs-rod.l{left:0}#info .hs-rod.r{left:28px;will-change:transform}
-#info .hs-roll{position:absolute;top:10px;bottom:10px;left:24px;width:16px;border-radius:8px;background:linear-gradient(90deg,#cdbf9f,#fbf6ea 45%,#d8cbb0);z-index:1;will-change:transform}
-#info .hs-tag{position:absolute;left:44px;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;padding:16px 9px;background:#f4ead3;border:1px solid rgba(120,80,30,.25);box-shadow:inset 0 0 0 3px #fbf5e6,0 10px 20px -12px rgba(60,30,10,.5);color:#3a2a1c;font-size:22px;letter-spacing:.18em;z-index:3;transition:opacity .3s;pointer-events:none}
-#info .hs-tag::before{content:"";position:absolute;left:-30px;right:-6px;top:46%;height:5px;background:linear-gradient(#d23a2a,#9e1a10);z-index:-1;border-radius:2px}
-#info .hs-m{position:absolute;transform:translate(-50%,-50%);border:0;background:none;padding:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;font:inherit;color:inherit}
-#info .hs-m .sl{display:block;padding:5px 8px 4px;background:#c8241b;color:#fbeee4;font:600 12px/1 Inter,system-ui,sans-serif;letter-spacing:.02em;border-radius:2px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.18),0 4px 12px -4px rgba(80,10,5,.5);transition:transform .45s cubic-bezier(.2,.8,.2,1.2),box-shadow .45s}
-#info .hs-m.hs-t .sl{font:400 15px/1 'Ma Shan Zheng',serif;padding:5px 6px 4px}
-#info .hs-m .nm{font:400 16px/1 var(--head);white-space:nowrap;padding:3px 7px;border-radius:3px;background:rgba(248,244,234,.88);color:var(--ink);opacity:0;transform:translateY(-4px);transition:opacity .4s,transform .4s}
-#info .hs-m.dk .nm{background:rgba(18,16,40,.62);color:#fbf2e6}
-#info .hs-m:not(.on):not(.past) .sl{opacity:.72}
-#info .hs-m.on .sl{transform:scale(1.18);box-shadow:inset 0 0 0 2px rgba(255,255,255,.25),0 0 0 6px rgba(200,36,27,.18),0 0 26px 6px rgba(255,140,60,.45)}
-#info .hs-m.on .nm,#info .hs-m:hover .nm,#info .hs-m:focus-visible .nm{opacity:1;transform:none}
-#info .hs-m:focus-visible{outline:none}#info .hs-m:focus-visible .sl{outline:2px solid #d8b46c;outline-offset:3px}
-#info .hs-ft{display:grid;grid-template-columns:minmax(300px,.9fr) 1.4fr;gap:4vw;align-items:end;padding:0 1.6vw}
-#info .hs-now{min-height:78px;transition:opacity .25s}#info .hs-now.sw{opacity:0}
-#info .hs-now time{font:600 13px Inter;letter-spacing:.08em;color:var(--red)}
-#info .hs-now b{display:block;margin-top:4px;font:400 clamp(22px,1.8vw,28px)/1.1 var(--head)}
-#info .hs-now p{margin-top:6px;font-size:14.5px;line-height:1.55;color:var(--ink2);max-width:34em}
-#info .hs-rail{position:relative;list-style:none;margin:0 0 6px;padding:0;display:flex;justify-content:space-between;border-top:2px solid rgba(43,35,33,.12)}
-#info .hs-fill{position:absolute;left:0;top:-2px;height:2px;width:calc(var(--f,0) * 100%);background:var(--red)}
-#info .hs-rail li{position:relative;padding-top:12px}
-#info .hs-rail li::before{content:"";position:absolute;left:50%;top:-6px;width:9px;height:9px;margin-left:-5px;border-radius:50%;background:var(--paper);border:1.5px solid rgba(43,35,33,.3);transition:.3s}
-#info .hs-rail li.past::before,#info .hs-rail li.on::before{border-color:var(--red);background:var(--red)}
-#info .hs-rail li.on::before{box-shadow:0 0 0 5px rgba(200,36,27,.15)}
-#info .hs-rail button{border:0;background:none;padding:0;font:500 13px Inter;color:var(--ink2);cursor:pointer}#info .hs-rail li.on button{color:var(--red)}
-#info .hs-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#secP .hs-scroll{position:relative;flex:1;min-height:0;margin:2.2vh 0 2.4vh}
+#secP .hs-paper{position:absolute;left:28px;right:28px;top:14px;bottom:14px;overflow:hidden;background:#f6f1e6;box-shadow:inset 0 0 50px rgba(120,90,50,.16),0 24px 50px -30px rgba(60,35,15,.45)}
+#secP .hs-paper::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(90deg,rgba(120,90,50,.03) 0 1px,transparent 1px 9px),linear-gradient(rgba(255,255,255,.18),transparent 12%,transparent 88%,rgba(90,60,30,.08))}
+#secP .hs-pan{position:absolute;left:0;top:0;height:100%;will-change:transform}
+#secP .hs-img{display:block;height:100%;width:100%;object-fit:cover;user-select:none;-webkit-user-drag:none}
+#secP .hs-rod{position:absolute;top:0;bottom:0;width:30px;border-radius:7px;background:linear-gradient(90deg,#2a0d08,#6b2016 35%,#3a120c 70%,#1a0705);box-shadow:0 12px 22px -10px rgba(0,0,0,.55);z-index:2}
+#secP .hs-rod::before,#secP .hs-rod::after{content:"";position:absolute;left:-5px;right:-5px;height:20px;border-radius:5px;background:linear-gradient(90deg,#7a5a24,#e7c57e 45%,#8a6428)}
+#secP .hs-rod::before{top:-12px}#secP .hs-rod::after{bottom:-12px}
+#secP .hs-rod.l{left:0}#secP .hs-rod.r{left:28px;will-change:transform}
+#secP .hs-roll{position:absolute;top:10px;bottom:10px;left:24px;width:16px;border-radius:8px;background:linear-gradient(90deg,#cdbf9f,#fbf6ea 45%,#d8cbb0);z-index:1;will-change:transform}
+#secP .hs-tag{position:absolute;left:44px;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;padding:16px 9px;background:#f4ead3;border:1px solid rgba(120,80,30,.25);box-shadow:inset 0 0 0 3px #fbf5e6,0 10px 20px -12px rgba(60,30,10,.5);color:#3a2a1c;font-size:22px;letter-spacing:.18em;z-index:3;transition:opacity .3s;pointer-events:none}
+#secP .hs-tag::before{content:"";position:absolute;left:-30px;right:-6px;top:46%;height:5px;background:linear-gradient(#d23a2a,#9e1a10);z-index:-1;border-radius:2px}
+#secP .hs-m{position:absolute;transform:translate(-50%,-50%);border:0;background:none;padding:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;font:inherit;color:inherit}
+#secP .hs-m .sl{display:block;padding:5px 8px 4px;background:#c8241b;color:#fbeee4;font:600 12px/1 Inter,system-ui,sans-serif;letter-spacing:.02em;border-radius:2px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.18),0 4px 12px -4px rgba(80,10,5,.5);transition:transform .45s cubic-bezier(.2,.8,.2,1.2),box-shadow .45s}
+#secP .hs-m.hs-t .sl{font:400 15px/1 'Ma Shan Zheng',serif;padding:5px 6px 4px}
+#secP .hs-m .nm{font:400 16px/1 var(--head);white-space:nowrap;padding:3px 7px;border-radius:3px;background:rgba(248,244,234,.88);color:var(--ink);opacity:0;transform:translateY(-4px);transition:opacity .4s,transform .4s}
+#secP .hs-m.dk .nm{background:rgba(18,16,40,.62);color:#fbf2e6}
+#secP .hs-m:not(.on):not(.past) .sl{opacity:.72}
+#secP .hs-m.on .sl{transform:scale(1.18);box-shadow:inset 0 0 0 2px rgba(255,255,255,.25),0 0 0 6px rgba(200,36,27,.18),0 0 26px 6px rgba(255,140,60,.45)}
+#secP .hs-m.on .nm,#secP .hs-m:hover .nm,#secP .hs-m:focus-visible .nm{opacity:1;transform:none}
+#secP .hs-m:focus-visible{outline:none}#secP .hs-m:focus-visible .sl{outline:2px solid #d8b46c;outline-offset:3px}
+#secP .hs-ft{display:grid;grid-template-columns:minmax(300px,.9fr) 1.4fr;gap:4vw;align-items:end;padding:0 1.6vw}
+#secP .hs-now{min-height:78px;transition:opacity .25s}#secP .hs-now.sw{opacity:0}
+#secP .hs-now time{font:600 13px Inter;letter-spacing:.08em;color:var(--red)}
+#secP .hs-now b{display:block;margin-top:4px;font:400 clamp(22px,1.8vw,28px)/1.1 var(--head)}
+#secP .hs-now p{margin-top:6px;font-size:14.5px;line-height:1.55;color:var(--ink2);max-width:34em}
+#secP .hs-rail{position:relative;list-style:none;margin:0 0 6px;padding:0;display:flex;justify-content:space-between;border-top:2px solid rgba(43,35,33,.12)}
+#secP .hs-fill{position:absolute;left:0;top:-2px;height:2px;width:calc(var(--f,0) * 100%);background:var(--red)}
+#secP .hs-rail li{position:relative;padding-top:12px}
+#secP .hs-rail li::before{content:"";position:absolute;left:50%;top:-6px;width:9px;height:9px;margin-left:-5px;border-radius:50%;background:var(--paper);border:1.5px solid rgba(43,35,33,.3);transition:.3s}
+#secP .hs-rail li.past::before,#secP .hs-rail li.on::before{border-color:var(--red);background:var(--red)}
+#secP .hs-rail li.on::before{box-shadow:0 0 0 5px rgba(200,36,27,.15)}
+#secP .hs-rail button{border:0;background:none;padding:0;font:500 13px Inter;color:var(--ink2);cursor:pointer}#secP .hs-rail li.on button{color:var(--red)}
+#secP .hs-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* ticket */
 #info #i-tix{padding-top:8vh}
 #info .ip{padding-top:11vh!important;padding-bottom:3vh!important}#info #i-proof{padding-top:13vh!important}#info .iend{padding:11vh 0 10vh!important}#info .quotes{margin-top:6vh!important}#info .nums{margin:5vh 0 5vh!important}
@@ -648,15 +648,15 @@ body.intro #hvC .cur,body.intro #hvC .sep.s2{display:none}
 #info .iend .sky i{position:absolute;left:var(--x);bottom:-40px;width:calc(22px * var(--s));height:calc(28px * var(--s));border-radius:40% 40% 46% 46%;background:radial-gradient(circle at 50% 70%,#fff0c8,#ffa94a 40%,#e0461f 85%);box-shadow:0 0 calc(24px * var(--s)) calc(6px * var(--s)) rgba(255,140,50,.35);opacity:0;animation:skyup var(--w) linear var(--d) infinite}
 @keyframes skyup{0%{transform:translate(0,0);opacity:0}8%{opacity:.85}70%{opacity:.7}100%{transform:translate(30px,-560px);opacity:0}}
 #info .iend .wrap{position:relative}
-@media (prefers-reduced-motion:reduce){#info .iend .sky{display:none}#info .hs-hint i{animation:none}}
+@media (prefers-reduced-motion:reduce){#info .iend .sky{display:none}#secP .hs-hint i{animation:none}}
 @media (max-width:900px),(max-aspect-ratio:1/1){
-  #info .hs{height:calc(var(--ivh,1vh) * 340)}
-  #info .hs-stage{padding:10.5vh 16px 106px}#info .hs-hd{padding:0 6px}#info .hs-hint{display:none}
-  #info .hs-scroll{margin:2vh 0 1.8vh;flex:0 0 44vh}
-  #info .hs-paper{left:20px;right:20px}#info .hs-tag{left:34px;font-size:18px;padding:12px 7px}#info .hs-rod{width:22px}#info .hs-rod.r{left:20px}#info .hs-roll{left:17px;width:12px}
-  #info .hs-m .sl{font-size:11px;padding:4px 6px 3px}#info .hs-m .nm{font-size:14px}
-  #info .hs-ft{grid-template-columns:1fr;gap:16px;padding:0 6px}#info .hs-now{min-height:120px}#info .hs-now b{font-size:24px}#info .hs-now p{font-size:14.5px}
-  #info .hs-rail button{font-size:0;width:12px;height:12px}#info .hs-rail li{padding-top:4px}
+  #secP .hs{height:calc(var(--ivh,1vh) * 340)}
+  #secP .hs-stage{padding:10.5vh 16px 106px}#secP .hs-hd{padding:0 6px}#secP .hs-hint{display:none}
+  #secP .hs-scroll{margin:2vh 0 1.8vh;flex:0 0 44vh}
+  #secP .hs-paper{left:20px;right:20px}#secP .hs-tag{left:34px;font-size:18px;padding:12px 7px}#secP .hs-rod{width:22px}#secP .hs-rod.r{left:20px}#secP .hs-roll{left:17px;width:12px}
+  #secP .hs-m .sl{font-size:11px;padding:4px 6px 3px}#secP .hs-m .nm{font-size:14px}
+  #secP .hs-ft{grid-template-columns:1fr;gap:16px;padding:0 6px}#secP .hs-now{min-height:120px}#secP .hs-now b{font-size:24px}#secP .hs-now p{font-size:14.5px}
+  #secP .hs-rail button{font-size:0;width:12px;height:12px}#secP .hs-rail li{padding-top:4px}
   #info .tk-grid{grid-template-columns:1fr;gap:6vh}#info .know{grid-template-columns:1fr;gap:20px}#info .tk{transform:none}
   #info .qks{grid-template-columns:1fr;gap:12px}#info .qh{flex-wrap:wrap;gap:10px 18px}#info .qh .lead{order:3;flex-basis:100%}#info .qh .cup{font-size:30px}#info .qk .no{width:54px;font-size:13px}#info .qk[open] summary{transform:translateX(8px)}#info .qk .slip p{margin-left:14px}
   #info .gal,#info .gal2{gap:16px!important}
@@ -682,6 +682,30 @@ body.intro #skipfab{display:inline-flex!important}
 #sndfab.gd,#sndfab.ic{opacity:0;pointer-events:none}
 #sndfab svg{width:17px;height:17px}
 @media (max-width:860px),(max-aspect-ratio:1/1){ #sndfab{left:12px;bottom:14px;width:38px;height:38px} html.mresOn #sndfab{bottom:96px} }
+</style><style id="r53css">
+#info{display:none!important}
+#secP{background:transparent}
+#secP .hs{position:absolute!important;inset:0;height:auto!important;padding:0!important}
+#secP .hs-stage{position:absolute;inset:0;height:100%!important;transform:none!important;font-family:'Inter',system-ui,sans-serif;color:var(--ink)}
+#secP h2{font-family:var(--head);font-weight:400;line-height:1.02;letter-spacing:-.01em;color:var(--ink)}
+#secP .hs-paper{background:#f6f1e6}
+#endbar{position:fixed!important;left:0!important;right:0!important;bottom:0!important;top:auto!important;display:block!important;padding:9vh 4.2vw 3.4vh!important;
+  background:linear-gradient(rgba(6,8,22,0),rgba(6,8,22,.78) 32%,rgba(6,8,22,.92))!important;color:#f3eadb!important;font-family:'Inter',system-ui,sans-serif;text-align:left!important}
+#endbar .ef{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:28px;align-items:start;max-width:1280px;margin:0 auto}
+#endbar .b{display:flex;align-items:center;gap:10px;font:400 19px/1 var(--head)!important}
+#endbar .seal{width:28px!important;height:28px!important;border-radius:5px!important;font-size:17px!important}
+#endbar .fb p{margin-top:12px;font-size:14px;line-height:1.55;color:rgba(243,234,219,.78)}#endbar .fb p.ms{color:rgba(243,234,219,.55)}
+#endbar h5{font:400 17px var(--head);margin:0 0 10px;color:#fbf2e6}
+#endbar .col{display:flex;flex-direction:column;gap:9px;font-size:14.5px}
+#endbar .col a{color:rgba(243,234,219,.78);text-decoration:none;cursor:pointer;overflow-wrap:anywhere}#endbar .col a:hover{color:#fff}
+#endbar .col .res{align-self:flex-start;margin-bottom:4px}
+#endbar .row{display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:1280px;margin:3vh auto 0;padding-top:2vh;border-top:1px solid rgba(243,234,219,.16)}
+#endbar .row .c{font-size:12.5px!important;letter-spacing:.02em!important;opacity:.7}
+@media (max-width:860px),(max-aspect-ratio:1/1){ #endbar{padding:12vh 18px 2.6vh!important;background:linear-gradient(rgba(6,8,22,0),rgba(6,8,22,.86) 34%,rgba(6,8,22,.95))!important}
+  #endbar .ef{grid-template-columns:1fr 1fr 1fr;gap:14px 12px} #endbar .fb{grid-column:1/-1} #endbar .fb p{display:none}
+  #endbar h5{font-size:14px;margin-bottom:6px} #endbar .col{gap:6px;font-size:12.5px} #endbar .col .res{padding:.55em .9em!important;font-size:12px!important}
+  #endbar .row{margin-top:1.8vh;padding-top:1.4vh} #endbar .row .c{font-size:11px!important} }
+#sndfab.ip{opacity:0;pointer-events:none}
 </style><style id="bootcss">
 #boot{position:fixed;inset:0;z-index:2147483000;color:#231b17;font-family:'Inter',system-ui,sans-serif;overflow:hidden;
   -webkit-mask-image:radial-gradient(circle at var(--hx,50%) var(--hy,50%),transparent var(--hr,-4px),#000 calc(var(--hr,-4px) + var(--hf,1px)));
@@ -890,7 +914,12 @@ body.intro #skipfab{display:inline-flex!important}
 <canvas id="gl"></canvas>
 <canvas id="glL"></canvas>
 <div id="gardenOv"><iframe title="The garden" allow="autoplay"></iframe><div class="gbar"><span class="seal brush">灯</span><span class="gt">Lantern Night · Saturday 20 February 2027</span><span class="pill res" data-book>Reserve your place</span></div><canvas id="gburn"></canvas><button class="x" aria-label="Leave the garden">×</button></div>
-<div id="endbar"><div class="b"><span class="seal">灯</span>Hongdeng 红灯</div><div class="m mono">Lantern Night · Saturday 20 February 2027 · from dusk · the Temple of Wishes</div><div class="r"><span class="res" data-book>Reserve your place</span><span class="again">Start again</span><span class="mono c">© Hongdeng 2027</span></div></div>
+<div id="endbar"><div class="ef">
+  <div class="fb"><div class="b"><span class="seal">灯</span>Hongdeng 红灯</div><p>Lantern Night at the Temple of Wishes<br>Hill Road, above the Old Town</p><p class="ms">Run by the Old Town Lantern Society since 2015</p></div>
+  <div class="col"><h5>Visit</h5><a data-hsgo="0">Getting there</a><a data-hsgo="1">The programme</a><a data-hsgo="0">Accessibility</a></div>
+  <div class="col"><h5>Tickets</h5><span class="res" data-book>Reserve your place</span><a href="#">Terms</a><a href="#">Refunds</a><a href="#">Privacy</a></div>
+  <div class="col"><h5>Follow</h5><a href="#">Instagram</a><a href="#">WeChat</a><a href="mailto:hello@hongdeng.example">hello@hongdeng.example</a></div>
+</div><div class="row"><span class="mono c">© Hongdeng 2027 · Saturday 20 February 2027 · from dusk · the Temple of Wishes</span><span class="again">Start again</span></div></div>
 <div id="book" aria-hidden="true" data-step="1"><div class="sheet" role="dialog" aria-modal="true" aria-labelledby="bkT">
   <div class="l"><div class="k">灯</div><h3 id="bkT">Lantern Night</h3><div class="d">Saturday 20 February 2027<br>From dusk · the Temple of Wishes</div><p>Your place includes one silk lantern, lit at the bell court and released over the garden at moonrise.</p><div class="lft">340 of 1,200 places left</div><div class="v">元宵</div></div>
   <button class="x" type="button" aria-label="Close">×</button>
@@ -960,7 +989,14 @@ body.intro #skipfab{display:inline-flex!important}
   </salamander-page>
     <div class="t"><h2>The dragon <br>chases the light.</h2><p>On the fifteenth night the dragon dance follows a glowing pearl through the streets. Here it follows your lantern.</p></div>
   </section>
-  <section class="sec" id="secF">
+  <section class="sec" id="secP"><div class="hs" id="i-plan" aria-label="Plan your night"><div class="hs-stage">
+  <div class="hs-hd"><div><h2>Plan your night</h2><p>From the Old Town to the garden · Saturday 20 February 2027</p></div><span class="hs-hint" aria-hidden="true">Scroll to unroll the night <i>→</i></span></div>
+  <div class="hs-scroll"><div class="hs-paper"><div class="hs-pan"><img class="hs-img" alt="A painted handscroll of the night: the Old Town and its quay, the lantern path up ninety-nine steps, the temple court with its bell, the moon garden, and the way home" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-dk="k67"><button class="hs-m hs-t" type="button" data-i="0" style="left:10.50%;top:74.00%" aria-label="Before dusk, Getting there"><span class="sl">行</span><span class="nm">Getting there</span></button><button class="hs-m" type="button" data-i="1" style="left:33.00%;top:86.00%" aria-label="17:30, Gates open"><span class="sl">17:30</span><span class="nm">Gates open</span></button><button class="hs-m" type="button" data-i="2" style="left:40.50%;top:52.00%" aria-label="18:00, The climb"><span class="sl">18:00</span><span class="nm">The climb</span></button><button class="hs-m" type="button" data-i="3" style="left:56.50%;top:52.00%" aria-label="19:00, Lion dance"><span class="sl">19:00</span><span class="nm">Lion dance</span></button><button class="hs-m" type="button" data-i="4" style="left:62.90%;top:40.00%" aria-label="19:30, The bell"><span class="sl">19:30</span><span class="nm">The bell</span></button><button class="hs-m" type="button" data-i="5" style="left:67.20%;top:66.00%" aria-label="20:15, Dragon dance"><span class="sl">20:15</span><span class="nm">Dragon dance</span></button><button class="hs-m" type="button" data-i="6" style="left:77.20%;top:52.00%" aria-label="21:00, Moonrise"><span class="sl">21:00</span><span class="nm">Moonrise</span></button><button class="hs-m" type="button" data-i="7" style="left:91.50%;top:66.00%" aria-label="22:30, The way home"><span class="sl">22:30</span><span class="nm">The way home</span></button></div></div>
+    <i class="hs-rod l" aria-hidden="true"></i><span class="hs-tag brush" aria-hidden="true">元宵夜游图</span><i class="hs-roll" aria-hidden="true"></i><i class="hs-rod r" aria-hidden="true"></i></div>
+  <div class="hs-ft"><div class="hs-now" aria-live="polite"><time></time><b></b><p></p></div><ol class="hs-rail" aria-hidden="true"><span class="hs-fill"></span><li data-i="0"><button type="button" tabindex="-1">Arrive</button></li><li data-i="1"><button type="button" tabindex="-1">17:30</button></li><li data-i="2"><button type="button" tabindex="-1">18:00</button></li><li data-i="3"><button type="button" tabindex="-1">19:00</button></li><li data-i="4"><button type="button" tabindex="-1">19:30</button></li><li data-i="5"><button type="button" tabindex="-1">20:15</button></li><li data-i="6"><button type="button" tabindex="-1">21:00</button></li><li data-i="7"><button type="button" tabindex="-1">22:30</button></li></ol></div>
+  <ol class="hs-sr"><li><b>Before dusk · Getting there</b> 20 minutes on foot from Old Town station along the red lanterns, or the shuttle from the river quay every 15 minutes, 16:45 to 23:30. The east path is step-free. No parking on the hill.</li><li><b>17:30 · Gates open</b> Collect your lantern and a cup of tea at the foot of the stairs.</li><li><b>18:00 · The climb</b> Ninety-nine steps at dusk, counted out loud.</li><li><b>19:00 · Lion dance</b> Drums in the court. The lions wake and chase the old year out.</li><li><b>19:30 · The bell</b> One stroke for the new year, and you can strike it yourself.</li><li><b>20:15 · Dragon dance</b> The dragon follows its pearl around the court.</li><li><b>21:00 · Moonrise</b> Every lantern is lit and let go over the garden.</li><li><b>22:30 · The way home</b> Lanterns line the path back down to the Old Town.</li></ol>
+</div></div></section>
+<section class="sec" id="secF">
     <div class="lines"><span>Hang it with patience.</span><span>Light it with intent.</span><span>Let it carry your wish.</span></div>
     <div class="big brush">新年快乐</div>
     <div class="cta"><span class="pill res" data-book>Reserve your place</span><span class="pill" data-fin>Enter the garden</span></div>
@@ -968,13 +1004,7 @@ body.intro #skipfab{display:inline-flex!important}
   </section>
 </div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="tkrough"><feTurbulence baseFrequency=".9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter></svg><div id="info" aria-label="Plan your night">
-  <section class="ip hs" id="i-plan" aria-label="Plan your night"><div class="hs-stage">
-  <div class="hs-hd"><div><h2>Plan your night</h2><p>From the Old Town to the garden · Saturday 20 February 2027</p></div><span class="hs-hint" aria-hidden="true">Scroll to unroll the night <i>→</i></span></div>
-  <div class="hs-scroll"><div class="hs-paper"><div class="hs-pan"><img class="hs-img" alt="A painted handscroll of the night: the Old Town and its quay, the lantern path up ninety-nine steps, the temple court with its bell, the moon garden, and the way home" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" data-dk="k67"><button class="hs-m hs-t" type="button" data-i="0" style="left:10.50%;top:74.00%" aria-label="Before dusk, Getting there"><span class="sl">行</span><span class="nm">Getting there</span></button><button class="hs-m" type="button" data-i="1" style="left:33.00%;top:86.00%" aria-label="17:30, Gates open"><span class="sl">17:30</span><span class="nm">Gates open</span></button><button class="hs-m" type="button" data-i="2" style="left:40.50%;top:52.00%" aria-label="18:00, The climb"><span class="sl">18:00</span><span class="nm">The climb</span></button><button class="hs-m" type="button" data-i="3" style="left:56.50%;top:52.00%" aria-label="19:00, Lion dance"><span class="sl">19:00</span><span class="nm">Lion dance</span></button><button class="hs-m" type="button" data-i="4" style="left:62.90%;top:40.00%" aria-label="19:30, The bell"><span class="sl">19:30</span><span class="nm">The bell</span></button><button class="hs-m" type="button" data-i="5" style="left:67.20%;top:66.00%" aria-label="20:15, Dragon dance"><span class="sl">20:15</span><span class="nm">Dragon dance</span></button><button class="hs-m" type="button" data-i="6" style="left:77.20%;top:52.00%" aria-label="21:00, Moonrise"><span class="sl">21:00</span><span class="nm">Moonrise</span></button><button class="hs-m" type="button" data-i="7" style="left:91.50%;top:66.00%" aria-label="22:30, The way home"><span class="sl">22:30</span><span class="nm">The way home</span></button></div></div>
-    <i class="hs-rod l" aria-hidden="true"></i><span class="hs-tag brush" aria-hidden="true">元宵夜游图</span><i class="hs-roll" aria-hidden="true"></i><i class="hs-rod r" aria-hidden="true"></i></div>
-  <div class="hs-ft"><div class="hs-now" aria-live="polite"><time></time><b></b><p></p></div><ol class="hs-rail" aria-hidden="true"><span class="hs-fill"></span><li data-i="0"><button type="button" tabindex="-1">Arrive</button></li><li data-i="1"><button type="button" tabindex="-1">17:30</button></li><li data-i="2"><button type="button" tabindex="-1">18:00</button></li><li data-i="3"><button type="button" tabindex="-1">19:00</button></li><li data-i="4"><button type="button" tabindex="-1">19:30</button></li><li data-i="5"><button type="button" tabindex="-1">20:15</button></li><li data-i="6"><button type="button" tabindex="-1">21:00</button></li><li data-i="7"><button type="button" tabindex="-1">22:30</button></li></ol></div>
-  <ol class="hs-sr"><li><b>Before dusk · Getting there</b> 20 minutes on foot from Old Town station along the red lanterns, or the shuttle from the river quay every 15 minutes, 16:45 to 23:30. The east path is step-free. No parking on the hill.</li><li><b>17:30 · Gates open</b> Collect your lantern and a cup of tea at the foot of the stairs.</li><li><b>18:00 · The climb</b> Ninety-nine steps at dusk, counted out loud.</li><li><b>19:00 · Lion dance</b> Drums in the court. The lions wake and chase the old year out.</li><li><b>19:30 · The bell</b> One stroke for the new year, and you can strike it yourself.</li><li><b>20:15 · Dragon dance</b> The dragon follows its pearl around the court.</li><li><b>21:00 · Moonrise</b> Every lantern is lit and let go over the garden.</li><li><b>22:30 · The way home</b> Lanterns line the path back down to the Old Town.</li></ol>
-</div></section><section class="ip iend" id="i-end"><div class="wrap">
+  <section class="ip iend" id="i-end"><div class="wrap">
     <span class="k brush">灯</span><h2>Your lantern is waiting</h2><p>Saturday 20 February 2027 · from dusk · the Temple of Wishes</p>
     <div class="cta"><span class="pill res" data-book>Reserve your place</span><span class="pill" data-garden>Light one now in the garden</span></div>
   </div></section>
@@ -992,7 +1022,7 @@ body.intro #skipfab{display:inline-flex!important}
   <span class="go" data-book>Reserve · 20 Feb</span>
 </nav>
 <header id="hvC" class="hvx"><a class="hv-br" data-hv="top"><span class="hv-seal">灯</span><span class="hv-word">Hongdeng</span></a><span class="sep"></span><span class="cur" role="button" aria-expanded="false"><s>序</s><span class="nm">Lantern Night</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg><span class="ring"></span><span class="rf"></span><span class="bd"></span></span><span class="sep s2"></span><button class="hv-sk" type="button" data-hv="skip">Skip the climb</button><button class="hv-sd" data-hv="sound" type="button" aria-label="Toggle sound" title="Sound"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.2L12 5.5v13l-4.8-4H4z"/><g class="w"><path d="M15.5 9.2a4 4 0 0 1 0 5.6"/><path d="M18 6.8a7.4 7.4 0 0 1 0 10.4"/></g><g class="x"><path d="M16 9.5l5 5M21 9.5l-5 5"/></g></svg></button><button class="hv-rs" type="button" data-hv="book">Reserve <em>· 20 Feb</em></button></header>
-<div id="hvCl" class="hvx"><a data-hv="go0"><s>一</s><b>The night</b><i>The story of the fifteenth night</i></a><a data-hv="go1"><s>二</s><b>Traditions</b><i>Reunion, red envelopes, the dragon</i></a><a data-hv="go2"><s>三</s><b>Visit</b><i>Programme, map and tickets</i></a><a data-hv="go3"><s>四</s><b>Your lantern</b><i>Reserve your place</i></a><a data-hv="go4"><s>五</s><b>The garden</b><i>Let your lantern go</i></a></div>
+<div id="hvCl" class="hvx"><a data-hv="go0"><s>一</s><b>The night</b><i>The story of the fifteenth night</i></a><a data-hv="go1"><s>二</s><b>Traditions</b><i>Reunion, red envelopes, the dragon</i></a><a data-hv="go2"><s>三</s><b>The dragon</b><i>The fire dragon wakes</i></a><a data-hv="go3"><s>四</s><b>Plan your night</b><i>Programme and how to get there</i></a><a data-hv="go4"><s>五</s><b>The garden</b><i>Let your lantern go</i></a></div>
 
 <script>window.__ESSAI = true;</script>
 <script type="importmap">
@@ -1026,10 +1056,10 @@ const HAN = '"Noto Serif SC","Songti SC","STSong",serif';
 /* ================================================================ the scroll: story keys (scroll screens -> camera x in viewport heights) */
 const CAM = [[0, 0], [.3, 0], [1.9, 2.75], [2.45, 2.75], [3.9, 5.35], [5.9, 5.35], [7.4, 8.25], [8.25, 8.25], [9.6, 10.85], [10.15, 10.85], [11.3, 13.4], [13.5, 13.4], [14.8, 15.7], [15.6, 15.7]];
 let S_TOTAL = 10.6;
-const CAMN = [[0, 0], [.3, 0], [1.9, 2.75], [2.45, 2.75], [4.2, 4.85], [5.6, 4.85], [6.0, 6.0], [7.0, 7.45], [7.5, 7.45], [8.7, 10.0], [9.9, 10.0], [10.6, 10.0]];
-const SMAP = [[0, 0], [.3, .3], [1.9, 1.9], [2.45, 2.45], [4.2, 7.4], [5.6, 8.25], [6.0, 8.9], [7.0, 9.6], [7.5, 10.15], [8.7, 11.3], [9.9, 13.5], [10.6, 13.6]];
-const GATE_S = 5.6, AFTER_S = 7.0, DMAX = .82, IS0 = 9.75; let GATE2_S = 10.15, infoH = 0;
-const DLC = 3.4; const SEC = { A: 0, B: 2.75, K: 5.35, C: 8.25 - DLC, T: 10.85 - DLC, D: 13.4 - DLC, F: 15.7 - DLC };
+const CAMN = [[0, 0], [.3, 0], [1.9, 2.75], [2.45, 2.75], [4.2, 4.85], [5.6, 4.85], [6.0, 6.0], [7.0, 7.45], [7.5, 7.45], [8.7, 10.0], [9.75, 10.0], [10.75, 12.6], [13.45, 12.6], [14.45, 12.6]];
+const SMAP = [[0, 0], [.3, .3], [1.9, 1.9], [2.45, 2.45], [4.2, 7.4], [5.6, 8.25], [6.0, 8.9], [7.0, 9.6], [7.5, 10.15], [8.7, 11.3], [9.9, 13.5], [10.6, 13.6], [14.45, 13.6]];
+const GATE_S = 5.6, AFTER_S = 7.0, DMAX = .82, IS0 = 9.75; let GATE2_S = 13.85, infoH = 0;
+const DLC = 3.4; const SEC = { A: 0, B: 2.75, K: 5.35, C: 8.25 - DLC, T: 10.85 - DLC, D: 13.4 - DLC, P: 12.6, F: 15.7 - DLC };
 
 function camAt(s) {
   if (s <= CAM[0][0]) return CAM[0][1];
@@ -1417,7 +1447,7 @@ const festD = Array.from({ length: 44 }, () => ({ x: (fR() - .5) * 1.9, y0: .3 +
 const clickD = Array.from({ length: 20 }, () => ({ on: false })); let clickI = 0;
 
 /* ================================================================ DOM */
-const secs = { A: $('#secA'), B: $('#secB'), K: $('#secK'), C: $('#secC'), T: $('#secT'), D: $('#secD'), F: $('#secF') };
+const secs = { A: $('#secA'), B: $('#secB'), K: $('#secK'), C: $('#secC'), T: $('#secT'), D: $('#secD'), P: $('#secP'), F: $('#secF') };
 const nav = $('#nav');
 const dragonEl = $('#secD salamander-page'), koiEl = $('#secK koi-pond');
 let W = innerWidth, H = innerHeight, asp = W / H;
@@ -1435,7 +1465,7 @@ document.querySelectorAll('[data-go]').forEach(el => el.addEventListener('click'
 let camX = 0, cur = scrollY / innerHeight, last = performance.now(), frozen = null, t0 = null;
 window.__freeze = s => { window.__intro?.skip(); frozen = s; cur = s; };
 window.__go = s => { frozen = null; scrollTo(0, s * H); cur = s; };
-function infoLayout() { const el = document.getElementById('info'); if (!el) return; infoH = el.offsetHeight; GATE2_S = IS0 + infoH / innerHeight + .12; S_TOTAL = GATE2_S + .45; $('#spacer').style.height = (S_TOTAL + 1) * 100 + 'vh'; }
+function infoLayout() { const el = document.getElementById('info'); if (!el) return; infoH = el.offsetHeight; GATE2_S = 13.85; S_TOTAL = GATE2_S + .45; $('#spacer').style.height = (S_TOTAL + 1) * 100 + 'vh'; }
 function resize() {
   W = innerWidth; H = innerHeight; asp = W / H; infoLayout();
   renderer.setSize(W, H, false); rendererL.setSize(W, H, false); camera.aspect = asp; camera.updateProjectionMatrix();
@@ -1447,7 +1477,7 @@ addEventListener('resize', resize); resize();
 const pwS = (T, s) => { if (s <= T[0][0]) return T[0][1]; for (let i = 0; i < T.length - 1; i++) { const [s0, a] = T[i], [s1, b] = T[i + 1]; if (s <= s1) return lerp(a, b, (s - s0) / (s1 - s0)); } return T[T.length - 1][1]; };
 const camAtN = s => { if (s <= CAMN[0][0]) return CAMN[0][1]; for (let i = 0; i < CAMN.length - 1; i++) { const [s0, a] = CAMN[i], [s1, b] = CAMN[i + 1]; if (s <= s1) { const e = eio(cl((s - s0) / (s1 - s0))); if (a === 2.75 && b === 8.25) { const G0 = 4.75, G1 = 6.6; let c = lerp(a, b - (G1 - G0), e); if (c > G0) c += G1 - G0; return c; } return lerp(a, b, e); } } return CAMN[CAMN.length - 1][1]; };
 function update(sN, time, dt) {
-  const s = pwS(SMAP, sN); camX = camAtN(sN);
+  const s = pwS(SMAP, sN); camX = camAtN(sN); if (window.__hsTick) window.__hsTick(sN);
   const intro = t0 === null ? 0 : cl((time - t0) / 2.4);
   const u = scrollMat.uniforms;
   u.uCam.value = camX; u.uTime.value = time; u.uIntro.value = intro;
@@ -1462,7 +1492,7 @@ function update(sN, time, dt) {
     if (vis) el.style.transform = `translate3d(${off.toFixed(1)}px,0,0)`;
   }
   { const a = cl(intro * 2 - 1.1); secs.A.style.opacity = a.toFixed(3); }
-  { const IF = document.getElementById('info'), y = (IS0 + 1 - sN) * H, yy = Math.max(-(infoH - H), Math.min(H + 4, y)); IF.style.transform = `translate3d(0,${yy.toFixed(1)}px,0)`; if (window.__infoTick) window.__infoTick(yy); const on = y < H && !window.__gardenOpen; if (IF.__on !== on) { IF.__on = on; IF.style.visibility = on ? 'visible' : 'hidden'; } window.__infoCover = on ? cl(1 - yy / H) : 0; }
+  { const IF = document.getElementById('info'), y = (IS0 + 1 - sN) * H, yy = Math.max(-(infoH - H), Math.min(H + 4, y)); IF.style.transform = `translate3d(0,${yy.toFixed(1)}px,0)`; if (window.__infoTick) window.__infoTick(yy); const on = false; if (IF.__on !== on) { IF.__on = on; IF.style.visibility = on ? 'visible' : 'hidden'; } window.__infoCover = on ? cl(1 - yy / H) : 0; }
   nav.classList.toggle('onDark', Math.abs(camX - SEC.C) < .5 && !(window.__infoCover > .5)); nav.classList.toggle('onInfo', window.__infoCover > .96); { const R = document.documentElement, bo = document.getElementById('book').classList.contains('on'); R.classList.toggle('infoOn', window.__infoCover > .35); R.classList.toggle('mresOn', asp < 1 && !intro.on && !window.__gardenOpen && !bo && (camX > 1.2 || window.__infoCover > 0)); }
   if (dragonEl) dragonEl.paused = Math.abs(camX - SEC.D) > asp * 1.02;
   if (koiEl) koiEl.paused = !window.__koiOpen;
@@ -9617,14 +9647,12 @@ await window.__DP2;
   var $ = function (q, r) { return (r || document).querySelector(q); }, IS0 = 9.75, subs = [];
   var OLD = [$('#nav [data-go="2.2"]'), $('#nav [data-go="7.2"]'), $('#nav [data-info="i-plan"]'), $('#nav [data-info="i-end"]'), $('#nav [data-garden]')];
   var H = window.__HV = { st: {}, on: function (f) { subs.push(f); },
-    go: function (k) { if (document.body.classList.contains('intro')) return; var o = OLD[k]; if (o) o.click(); },
+    go: function (k) { if (document.body.classList.contains('intro')) return; if (k >= 4) { var o = OLD[4]; if (o) o.click(); return; } var S = stops(); scrollTo({ top: (S[k] + (k === 3 ? .2 : .05)) * innerHeight, behavior: 'smooth' }); },
     book: function () { if (window.__book) window.__book(); else window.__bookWanted = true; },
     skip: function () { var o = $('#intro .iskip'); if (o) o.click(); },
     sound: function () { var o = $('button[aria-label="Sound"]'); if (o) o.click(); },
     top: function () { if (!document.body.classList.contains('intro')) scrollTo({ top: 0, behavior: 'smooth' }); } };
-  function stops() { var h = innerHeight, sp = $('#spacer'), pl = $('#i-plan'), fq = $('#i-end'), end = sp ? sp.offsetHeight / h - 1 : 13;
-    var s2 = pl ? IS0 + 1 + (pl.offsetTop - .3 * h) / h : 11.5, s3 = fq ? IS0 + 1 + (fq.offsetTop - .3 * h) / h : 13; return [2.2, 7.2, s2, s3, Math.max(s3 + .3, end - .05)]; }
-  function tick() {
+  function stops() { var h = innerHeight, sp = $('#spacer'), end = sp ? sp.offsetHeight / h - 1 : 14.3, HS = window.__HS || [10.75, 13.45]; return [2.2, 7.2, 8.45, HS[0] - .2, Math.max(HS[1] + .15, end - .05)]; } function tick() {
     var B = document.body, st = H.st, nav = $('#nav'), o = $('button[aria-label="Sound"]');
     st.intro = B.classList.contains('intro'); st.dkScene = !!(nav && nav.classList.contains('onDark')); st.dk = st.intro || st.dkScene; st.gd = !!window.__gardenOpen;
     st.live = !!(o && o.style.width === '34px'); var t = $('#intro .iskip'); st.skipLabel = t ? t.textContent : 'Skip';
@@ -9640,7 +9668,7 @@ await window.__DP2;
     if (a === 'book') H.book(); else if (a === 'skip') H.skip(); else if (a === 'sound') H.sound(); else if (a === 'top') H.top(); else if (/^go\d$/.test(a)) { if (H.close) H.close(); setTimeout(function () { H.go(+a.slice(2)); }, H.close ? 280 : 0); } });
   requestAnimationFrame(tick);
 })();
-(function(){ var h=document.getElementById('hvC'), L=document.getElementById('hvCl'), cur=h.querySelector('.cur'), nm=cur.querySelector('.nm'), sn=cur.querySelector('s'), rf=cur.querySelector('.rf'), bd=cur.querySelector('.bd'), q=-1, A=L.querySelectorAll('a'), N=['The night','Traditions','Visit','Your lantern','The garden'], U=['一','二','三','四','五'], last=-2;
+(function(){ var h=document.getElementById('hvC'), L=document.getElementById('hvCl'), cur=h.querySelector('.cur'), nm=cur.querySelector('.nm'), sn=cur.querySelector('s'), rf=cur.querySelector('.rf'), bd=cur.querySelector('.bd'), q=-1, A=L.querySelectorAll('a'), N=['The night','Traditions','The dragon','Plan your night','The garden'], U=['一','二','三','四','五'], last=-2;
   var op=function(on){ L.classList.toggle('on',on); h.classList.toggle('open',on); cur.setAttribute('aria-expanded',on); }; window.__HV.close=function(){op(false);}; window.__HV.open=function(){op(true);};
   cur.addEventListener('click',function(e){ e.stopPropagation(); op(!L.classList.contains('on')); }); document.addEventListener('click',function(e){ if(!e.target.closest('#hvCl')&&!e.target.closest('#hvC .cur')) op(false); });
   window.__HV.on(function(st){ h.classList.toggle('dk',st.dk); h.classList.toggle('gd',st.gd); if(st.intro) op(false);
@@ -9949,12 +9977,12 @@ await window.__DP2;
     rail.style.setProperty('--f', (q / (N - 1)).toFixed(4));
     tag.style.opacity = Math.max(0, 1 - u * 4).toFixed(3); setK(Math.round(q)); if (hint) hint.style.opacity = p > .03 ? '0' : '1';
   }
-  window.__infoTick = function (yy) {
-    var top = yy + top0, pin = cl(-top, 0, secH - H);
-    st.style.transform = 'translate3d(0,' + pin.toFixed(1) + 'px,0)';
-    var p = pin / Math.max(1, secH - H); if (!dirty && Math.abs(p - P) < 1e-5) return; P = p; dirty = false; draw(p);
+  window.__HS = [10.75, 13.45];
+  window.__hsTick = function (sN) {
+    var p = cl((sN - window.__HS[0]) / (window.__HS[1] - window.__HS[0]), 0, 1);
+    if (!dirty && Math.abs(p - P) < 1e-5) return; P = p; dirty = false; draw(p);
   };
-  function goTo(k) { var p = UN + k / (N - 1) * PN, s = IS0 + 1 + (top0 + p * (secH - H)) / H; scrollTo({ top: s * H, behavior: 'smooth' }); }
+  function goTo(k) { var p = UN + k / (N - 1) * PN, s = window.__HS[0] + p * (window.__HS[1] - window.__HS[0]); scrollTo({ top: s * H, behavior: 'smooth' }); }
   M.forEach(function (m, i) { m.addEventListener('click', function (e) { e.stopPropagation(); goTo(i); }); });
   R.forEach(function (r, i) { r.querySelector('button').addEventListener('click', function (e) { e.stopPropagation(); goTo(i); }); });
   lay(); setK(0); draw(0);
@@ -9997,6 +10025,15 @@ await window.__DP2;
   var k = document.querySelector('#hvC .hv-sk'); if (k) { k.id = 'skipfab'; document.body.appendChild(k); }
   if (window.__HV) window.__HV.on(function (st) { b.classList.toggle('dk', !!st.dk); b.classList.toggle('gd', !!st.gd); });
   setInterval(function () { b.classList.toggle('ic', (window.__infoCover || 0) > .6); }, 250);
+})();
+</script>
+<script>
+(function () {
+  document.querySelectorAll('#endbar [data-hsgo]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation();
+    var k = +a.getAttribute('data-hsgo'), x = document.querySelector('#gardenOv .x'); if (x) x.click();
+    setTimeout(function () { var HS = window.__HS || [10.75, 13.45]; scrollTo({ top: (HS[0] + (k ? .3 : .02) * (HS[1] - HS[0])) * innerHeight, behavior: 'smooth' }); }, 900); }); });
+  // the sound button steps aside while the handscroll is on screen (it sat on the caption / the rail)
+  setInterval(function () { var b = document.getElementById('sndfab'), HS = window.__HS; if (!b || !HS) return; var s = scrollY / innerHeight; b.classList.toggle('ip', s > HS[0] - .5 && !window.__gardenOpen); }, 250);
 })();
 </script>
 </body>

@@ -564,20 +564,21 @@ willow(-9.4, 7.2, 3.9, [2.2, -1.0], 2.8, 3); willow(-9.8, 5.8, 4.3, [2.6, -.6], 
   for (const [x, z, y] of [[-3.7, 5.3, .8], [-5.1, 6.6, .95], [5.9, .2, .85], [-7, -6.2, .9]]) { const b = new THREE.Mesh(new THREE.SphereGeometry(.07, 12, 8).scale(1, 1.7, 1), petM); b.position.set(x, y, z); G.add(b); const st = new THREE.Mesh(new THREE.CylinderGeometry(.01, .014, y + .3, 5), new THREE.MeshStandardMaterial({ color: '#3d5a32' })); st.position.set(x, (y - .3) / 2, z); G.add(st); }
 }
 
+const TBG = new THREE.Group(); /* R53: built but never added to the scene */
 /* ---------------- a stone table in front of the pavilion, a sheet of rice paper painted with koi ---------------- */
 const TBL = { x: -.9, z: -12.55, y: 1.08 + .78 };
 { const gm = MT.granite.clone(); gm.color.set('#cfc9c0');
-  const top = new THREE.Mesh(new THREE.CylinderGeometry(.52, .5, .09, 40), gm); top.position.set(TBL.x, TBL.y - .045, TBL.z); top.castShadow = top.receiveShadow = true; G.add(top);
-  const lip = new THREE.Mesh(new THREE.TorusGeometry(.505, .022, 8, 48).rotateX(Math.PI / 2), gm); lip.position.set(TBL.x, TBL.y - .05, TBL.z); G.add(lip);
-  const ped = new THREE.Mesh(new THREE.CylinderGeometry(.16, .26, .7, 24), gm); ped.position.set(TBL.x, 1.08 + .35, TBL.z); ped.castShadow = true; G.add(ped);
-  for (const a of [.9, 2.5, 4.1, 5.6]) { const s = new THREE.Mesh(new THREE.CylinderGeometry(.19, .22, .44, 22), gm); s.position.set(TBL.x + Math.cos(a) * .82, 1.08 + .22, TBL.z + Math.sin(a) * .82); s.castShadow = true; G.add(s); }
+  const top = new THREE.Mesh(new THREE.CylinderGeometry(.52, .5, .09, 40), gm); top.position.set(TBL.x, TBL.y - .045, TBL.z); top.castShadow = top.receiveShadow = true; TBG.add(top);
+  const lip = new THREE.Mesh(new THREE.TorusGeometry(.505, .022, 8, 48).rotateX(Math.PI / 2), gm); lip.position.set(TBL.x, TBL.y - .05, TBL.z); TBG.add(lip);
+  const ped = new THREE.Mesh(new THREE.CylinderGeometry(.16, .26, .7, 24), gm); ped.position.set(TBL.x, 1.08 + .35, TBL.z); ped.castShadow = true; TBG.add(ped);
+  for (const a of [.9, 2.5, 4.1, 5.6]) { const s = new THREE.Mesh(new THREE.CylinderGeometry(.19, .22, .44, 22), gm); s.position.set(TBL.x + Math.cos(a) * .82, 1.08 + .22, TBL.z + Math.sin(a) * .82); s.castShadow = true; TBG.add(s); }
   // rice paper: fibres, a deckled edge, two koi brushed in sumi with a touch of vermilion, a red seal
   const c = document.createElement('canvas'); c.width = 2048; c.height = 1448; paintKoiSheet(c);
   const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 8;
   document.fonts.load('80px "Ma Shan Zheng"', '年有余鱼').then(() => { paintKoiSheet(c); tx.needsUpdate = true; }).catch(() => { });
   const sh = new THREE.Mesh(new THREE.PlaneGeometry(.58, .41, 12, 8).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({ map: tx, roughness: .92, color: '#efe6d4', emissive: new THREE.Color('#ffe9c8'), emissiveMap: tx, emissiveIntensity: .07 }));
   { const p = sh.geometry.attributes.position; for (let i = 0; i < p.count; i++) { const u = p.getX(i) / .29; p.setY(i, .004 + .006 * u * u); } sh.geometry.computeVertexNormals(); }
-  sh.position.set(TBL.x, TBL.y + .002, TBL.z); sh.rotation.y = .12; sh.receiveShadow = true; G.add(sh); TBL.sheet = sh; }
+  sh.position.set(TBL.x, TBL.y + .002, TBL.z); sh.rotation.y = .12; sh.receiveShadow = true; TBG.add(sh); TBL.sheet = sh; }
 /* ---------------- koi under the surface ---------------- */
 let RIPK = 14, RIPA = .012, RIPS = 1.1; window.__rip = (k, a, s) => { RIPK = k; RIPA = a; if (s !== undefined) RIPS = s; }; const w4 = k => 0;
 const inPond = (x, z, m = 0) => { let c = false; for (let i = 0, j = POND.length - 1; i < POND.length; j = i++) { const [xi, zi] = POND[i], [xj, zj] = POND[j]; const ax = xi + (-1 - xi) * m / 9, az = zi + (-2 - zi) * m / 12, bx = xj + (-1 - xj) * m / 9, bz = zj + (-2 - zj) * m / 12; if ((az > z) !== (bz > z) && x < (bx - ax) * (z - az) / (bz - az) + ax) c = !c; } return c; };
@@ -766,7 +767,7 @@ window.__SND = SND;
 const clock = new THREE.Clock(); let tt = 0;
 const lookT = new THREE.Vector3();
 window.__garden = { st: {}, water, scene, renderer, cam, G, ripRT, ripMat, KOI, getRipI: () => ripI };
-const TAU = .22, P0 = .565; const _tbP = new THREE.Vector3(), _tbL = new THREE.Vector3(); TBL.open = false;
+const TAU = 0, P0 = .565; const _tbP = new THREE.Vector3(), _tbL = new THREE.Vector3(); TBL.open = false;
 const splice = r => r < P0 ? [r, 0] : r < P0 + TAU ? [P0, (r - P0) / TAU] : [r - TAU, 1.0001];
 function frame() { const dt = window.__fdt || Math.min(.05, clock.getDelta()); tt += dt;
   pS += (pT - pS) * (1 - Math.exp(-dt * 3.2)); const [p, tb] = splice(pS * (1 + TAU));
