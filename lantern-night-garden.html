@@ -40,15 +40,25 @@ html.tabling .cap { opacity: 0 !important; transition: opacity .4s; }
 
 .cap .t{font-family:'Marcellus',Georgia,serif!important;font-weight:400!important;letter-spacing:-.005em!important;text-transform:none!important}
 </style>
+
+<style id="r54css">
+#c0{display:none!important}
+.cap.ch{left:6vw;right:6vw;top:auto;bottom:13vh;text-align:left;color:#f6efe6;text-shadow:0 1px 3px rgba(0,0,0,.4),0 0 2.6vw rgba(8,8,30,.6)}
+.cap.ch.r{text-align:right}
+.cap.ch h2{font-family:'Marcellus',Georgia,serif;font-weight:400;font-size:clamp(38px,5.2vw,108px);line-height:1;letter-spacing:-.01em}
+.cap.ch p{font-family:'Inter',system-ui,sans-serif;font-weight:400;font-size:clamp(14px,1vw,18px);line-height:1.5;max-width:30ch;margin-top:2vh;color:#fbf5ec}
+.cap.ch.r p{margin-left:auto}
+@media (max-aspect-ratio:1/1){ .cap.ch{bottom:16vh} .cap.ch h2{font-size:clamp(34px,10vw,56px)} }
+</style>
 </head>
 <body>
 <canvas id="gl"></canvas>
 <main><div id="room"></div></main>
-<div class="cap" id="c0"><span class="han">园</span><div class="t">The Garden</div><div class="s">Scroll to cross the water</div><script>if (matchMedia("(pointer: coarse)").matches) document.currentScript.previousElementSibling.textContent = "Swipe up to cross the water";</script></div>
-<div class="cap line" id="ck">The koi come to anyone who stops on the bridge.</div>
-<div class="cap line" id="c1">The bridge never runs straight.<br>Spirits only walk in straight lines.</div>
-<div class="cap line" id="c2">The pavilion was built for one thing:<br>to watch the moon on the pond.</div>
-<div class="cap line" id="c3">Then the whole city lets its lanterns go.</div>
+<div class="cap" id="c0"><script>if (matchMedia("(pointer: coarse)").matches) document.currentScript.previousElementSibling.textContent = "Swipe up to cross the water";</script></div>
+<div class="cap ch" id="ck"><h2>Koi under<br>the bridge</h2><p>The koi come to anyone who stops on the bridge. Wherever they swim, the year’s wishes follow.</p></div>
+<div class="cap ch r" id="c1"><h2>The bridge never<br>runs straight</h2><p>Spirits only walk in straight lines, so every bridge in the garden turns across the water.</p></div>
+<div class="cap ch" id="c2"><h2>A pavilion<br>for the moon</h2><p>It was built for one thing: to watch the moon rise over the pond.</p></div>
+<div class="cap ch r" id="c3"><h2>Let your<br>lantern go</h2><p>Then the whole city lets its lanterns go, three thousand wishes over the garden.</p></div>
 <div class="cap" id="c4"><span class="han">新年快乐</span><div class="t">May the new year light your way.</div></div>
 <button id="snd">Sound on</button>
 <div id="gate"><div class="in"><span class="han">园</span><div class="pct" id="pct">000</div><div class="go"><button id="goSound">Enter with sound</button><button class="q" id="goQuiet">Enter in silence</button></div></div></div>
