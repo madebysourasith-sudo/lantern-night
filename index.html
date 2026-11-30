@@ -706,6 +706,14 @@ body.intro #skipfab{display:inline-flex!important}
   #endbar h5{font-size:14px;margin-bottom:6px} #endbar .col{gap:6px;font-size:12.5px} #endbar .col .res{padding:.55em .9em!important;font-size:12px!important}
   #endbar .row{margin-top:1.8vh;padding-top:1.4vh} #endbar .row .c{font-size:11px!important} }
 #sndfab.ip{opacity:0;pointer-events:none}
+</style><style id="r55css">
+#hvC .hv-rs{display:inline-flex!important;height:40px;padding:0 20px;margin-left:4px;font:500 14px/1 'Inter',system-ui,sans-serif;letter-spacing:.005em;white-space:nowrap}
+#hvC .sep.s2{display:block!important}
+body.intro #hvC .sep.s2{display:none!important}
+#hvC .cur{min-width:0;gap:10px;padding:0 14px 0 16px}
+#hvC .cur .nm{font:500 14px/1 'Inter',system-ui,sans-serif}
+#hvC .cur .ring,#hvC .cur .rf,#hvC .cur .bd{display:none!important}
+@media (max-width:860px),(max-aspect-ratio:1/1){ #hvC .hv-rs{padding:0 14px;font-size:13px} #hvC .cur{min-width:0} html.mresOn #hvC .hv-rs,html.mresOn #hvC .sep.s2{display:none!important} }
 </style><style id="bootcss">
 #boot{position:fixed;inset:0;z-index:2147483000;color:#231b17;font-family:'Inter',system-ui,sans-serif;overflow:hidden;
   -webkit-mask-image:radial-gradient(circle at var(--hx,50%) var(--hy,50%),transparent var(--hr,-4px),#000 calc(var(--hr,-4px) + var(--hf,1px)));
@@ -1024,7 +1032,7 @@ body.intro #skipfab{display:inline-flex!important}
   <div class="links"><span data-go="2.2">The night</span><span data-go="7.2">Traditions</span><span data-info="i-plan">Visit</span><span data-info="i-end">FAQ</span><span data-garden>Garden</span></div>
   <span class="go" data-book>Reserve · 20 Feb</span>
 </nav>
-<header id="hvC" class="hvx"><a class="hv-br" data-hv="top"><span class="hv-seal">灯</span><span class="hv-word">Hongdeng</span></a><span class="sep"></span><span class="cur" role="button" aria-expanded="false"><s>序</s><span class="nm">Lantern Night</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg><span class="ring"></span><span class="rf"></span><span class="bd"></span></span><span class="sep s2"></span><button class="hv-sk" type="button" data-hv="skip">Skip the climb</button><button class="hv-sd" data-hv="sound" type="button" aria-label="Toggle sound" title="Sound"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.2L12 5.5v13l-4.8-4H4z"/><g class="w"><path d="M15.5 9.2a4 4 0 0 1 0 5.6"/><path d="M18 6.8a7.4 7.4 0 0 1 0 10.4"/></g><g class="x"><path d="M16 9.5l5 5M21 9.5l-5 5"/></g></svg></button><button class="hv-rs" type="button" data-hv="book">Reserve <em>· 20 Feb</em></button></header>
+<header id="hvC" class="hvx"><a class="hv-br" data-hv="top"><span class="hv-seal">灯</span><span class="hv-word">Hongdeng</span></a><span class="sep"></span><span class="cur" role="button" aria-expanded="false" aria-label="Open the menu"><span class="nm">Menu</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg><span class="ring"></span><span class="rf"></span><span class="bd"></span></span><span class="sep s2"></span><button class="hv-sk" type="button" data-hv="skip">Skip the climb</button><button class="hv-sd" data-hv="sound" type="button" aria-label="Toggle sound" title="Sound"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.2L12 5.5v13l-4.8-4H4z"/><g class="w"><path d="M15.5 9.2a4 4 0 0 1 0 5.6"/><path d="M18 6.8a7.4 7.4 0 0 1 0 10.4"/></g><g class="x"><path d="M16 9.5l5 5M21 9.5l-5 5"/></g></svg></button><button class="hv-rs" type="button" data-hv="book">Reserve your place</button></header>
 <div id="hvCl" class="hvx"><a data-hv="go0"><s>一</s><b>The night</b><i>The story of the fifteenth night</i></a><a data-hv="go1"><s>二</s><b>Traditions</b><i>Reunion, red envelopes, the dragon</i></a><a data-hv="go2"><s>三</s><b>The dragon</b><i>The fire dragon wakes</i></a><a data-hv="go3"><s>四</s><b>Plan your night</b><i>Programme and how to get there</i></a><a data-hv="go4"><s>五</s><b>The garden</b><i>Let your lantern go</i></a></div>
 
 <script>window.__ESSAI = true;</script>
@@ -9675,7 +9683,7 @@ await window.__DP2;
   var op=function(on){ L.classList.toggle('on',on); h.classList.toggle('open',on); cur.setAttribute('aria-expanded',on); }; window.__HV.close=function(){op(false);}; window.__HV.open=function(){op(true);};
   cur.addEventListener('click',function(e){ e.stopPropagation(); op(!L.classList.contains('on')); }); document.addEventListener('click',function(e){ if(!e.target.closest('#hvCl')&&!e.target.closest('#hvC .cur')) op(false); });
   window.__HV.on(function(st){ h.classList.toggle('dk',st.dk); h.classList.toggle('gd',st.gd); if(st.intro) op(false);
-    if(st.act!==last){ last=st.act; nm.textContent = st.act<0 ? 'Lantern Night' : N[st.act]; sn.textContent = st.act<0 ? '序' : U[st.act]; }
+    if(st.act!==last){ last=st.act; nm.textContent = 'Menu'; }
     var t = st.k<0 ? 0 : st.pos; q = q<0 ? t : q + (t-q)*.15; rf.style.width = 'calc((100% - 28px) * ' + q.toFixed(4) + ')'; bd.style.left = 'calc(14px + (100% - 28px) * ' + q.toFixed(4) + ')'; bd.style.opacity = st.k<0 ? Math.min(1, st.pre*1.5).toFixed(2) : 1; A.forEach(function(a,i){ a.classList.toggle('on', i===st.act); }); }); })();</script>
 <script>/* Brocade Reserve buttons — boutons/brocade-button.html made reusable for Lantern Night.
    One shared WebGL context renders every button (each keeps its own textures + spring state), the result is
